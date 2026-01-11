@@ -1,4 +1,5 @@
-# Personal Portfolio of Dani
+# Personal Portfolio
+
 A modern, responsive personal portfolio website built with React and TailwindCSS.
 
 ## Features
@@ -58,7 +59,9 @@ Update the following files with your personal information:
 3. Or connect your GitHub repository to Netlify for automatic deployments
 
 ### Vercel
-This project is configured for deployment on Vercel. Simply connect your GitHub repository to Vercel and it will be deployed automatically. The `vercel.json` file in the root of the project contains the necessary configuration.
+1. Install Vercel CLI: `npm i -g vercel`
+2. Run `vercel` in the project directory
+3. Follow the prompts to deploy
 
 ### GitHub Pages
 1. Install gh-pages: `npm install --save-dev gh-pages`
